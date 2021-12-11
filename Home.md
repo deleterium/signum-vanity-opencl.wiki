@@ -13,4 +13,5 @@ Options and speed reached by users. Feel free to add your contribution.
 | --- | --- | --- |
 | 63k | AMD Ryzen 3 1300x | Default options. Linux. v1.0 |
 | 40k | Intel Skylake U | Default options. Windows. v1.0.|
+| 34k | Intel i5 M 520 | Default options (no OpenCL capable Intel processor) |
 
