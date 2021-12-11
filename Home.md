@@ -1,4 +1,5 @@
-Hardware knowledge wiki. Options and speed reached by users. Feel free to add your contribution.
+# Knowledge base
+Options and speed reached by users. Feel free to add your contribution.
 
 # GPU
 | Rank | Tries/s | Model | User comments |
