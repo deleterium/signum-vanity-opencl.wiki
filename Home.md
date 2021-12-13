@@ -7,6 +7,7 @@ Options and speed reached by users. Feel free to add your contribution.
 | 2M | AMD RX470 | `--gpu-threads 2097152 --gpu-work-size 128` Linux. v1.0 |
 | 510k | AMD RX550 | `--gpu-threads 2097152 --gpu-work-size 64` Linux. v1.0 |
 | 190k | Intel HD 520 | `--gpu-threads 2400 --gpu-work-size 240` Windows. v1.0 (same processor result named Intel Skylake U) |
+| 4M | GTX1080Ti | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
 
 # CPU
 | Tries/s | Model | User comments |
