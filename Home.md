@@ -4,15 +4,16 @@ Options and speed reached by users. Feel free to add your contribution.
 # GPU
 | Tries/s | Model | User comments |
 | --- | --- | --- |
+| 4M | GTX1080Ti | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
 | 2M | AMD RX470 | `--gpu-threads 2097152 --gpu-work-size 128` Linux. v1.0 |
+| 1.5M | GTX1060 Max Q (Mobile) | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
 | 510k | AMD RX550 | `--gpu-threads 2097152 --gpu-work-size 64` Linux. v1.0 |
 | 190k | Intel HD 520 | `--gpu-threads 2400 --gpu-work-size 240` Windows. v1.0 (same processor result named Intel Skylake U) |
-| 4M | GTX1080Ti | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
-| 1.5M | GTX1060 Max Q (Mobile) | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
 
 # CPU
 | Tries/s | Model | User comments |
 | --- | --- | --- |
+| 89k | AMD Ryzen 3 3800XT | Default options. Linux. v1.2 |
 | 63k | AMD Ryzen 3 1300x | Default options. Linux. v1.0 |
 | 40k | Intel Skylake U | Default options. Windows. v1.0.|
 | 34k | Intel i5 M 520 | Default options (no OpenCL capable Intel processor) |
