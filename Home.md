@@ -4,7 +4,7 @@ Options and speed reached by users. Feel free to add your contribution.
 # GPU
 | Tries/s | Model | User comments |
 | --- | --- | --- |
-| 7.8M | RTX 2060 | `--use-bip39` Windows v1.3 |
+| 10M | RTX 2060 | Total hash running two instances with `--use-bip39` Windows v1.3 |
 | 4M | GTX1080Ti | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
 | 2M | AMD RX470 | `--gpu-threads 2097152 --gpu-work-size 128` Linux. v1.0 |
 | 1.5M | GTX1060 Max Q (Mobile) | `--gpu-work-size 256 --gpu-threads 2097152` Windows v1.1.1 |
