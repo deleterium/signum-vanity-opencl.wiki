@@ -15,6 +15,7 @@ Options and speed reached by users. Feel free to add your contribution.
 # CPU
 | Tries/s | Model | User comments |
 | --- | --- | --- |
+| 1M  | AMD Ryzen 9 5950X | Default options, Windows 10, v1.3, 16 Instances
 | 89k | AMD Ryzen 3 3800XT | Default options. Linux. v1.2 |
 | 63k | AMD Ryzen 3 1300x | Default options. Linux. v1.0 |
 | 40k | Intel Skylake U | Default options. Windows. v1.0.|
