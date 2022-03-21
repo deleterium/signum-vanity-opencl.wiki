@@ -15,9 +15,10 @@ Options and speed reached by users. Feel free to add your contribution.
 # CPU
 | Tries/s | Model | User comments |
 | --- | --- | --- |
-| 1M  | AMD Ryzen 9 5950X | --use-bip39, Windows 10, v1.3, 16 Instances
-| 89k | AMD Ryzen 3 3800XT | Default options. Linux. v1.2 |
+| 1M  | AMD Ryzen 9 5950X | `--use-bip39` Windows 10. v1.3.1. 16 instances |
+| 680k | AMD Ryzen 7 3800XT | Default options. Linux. v1.3.1. 8 instances |
+| 92k | AMD Ryzen 7 3800XT | Default options. Linux. v1.3.1 |
 | 63k | AMD Ryzen 3 1300x | Default options. Linux. v1.0 |
-| 40k | Intel Skylake U | Default options. Windows. v1.0.|
+| 40k | Intel Skylake U | Default options. Windows. v1.0 |
 | 34k | Intel i5 M 520 | Default options (no OpenCL capable Intel processor) |
 
